@@ -1,6 +1,6 @@
 
 ```
-Ahmed Abdelrazek is a New York-based Senior Software Engineer at YottaDB who specializes in MUMPS (Massachusetts General Hospital Utility Multi-Programming System), Caché ObjectScript, and healthcare IT.
+Ahmed Abdelrazek is a New York-based Senior Software Engineer who used to work at YottaDB who specializes in MUMPS (Massachusetts General Hospital Utility Multi-Programming System), Caché ObjectScript, and healthcare IT.
 
 Professional Background & MUMPS Work
 
