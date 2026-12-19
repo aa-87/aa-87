@@ -1,5 +1,3 @@
-# Today (December 17th 2026) I googled "Ahmed Abdelrazek MUMPS", below is what came up. No mention of how much I love APPLE (57th Street and 5th Ave + Grand Central + The one at TWC [ Never the one at Barclays...long story] ).
-## Hi there from Homeless Ahmed @ Grand Central Apple 👋
 
 ```
 Ahmed Abdelrazek is a New York-based Senior Software Engineer at YottaDB who specializes in MUMPS (Massachusetts General Hospital Utility Multi-Programming System), Caché ObjectScript, and healthcare IT.
